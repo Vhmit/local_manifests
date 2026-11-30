@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- Track -->
+  <remote name="pocolegacy" fetch="https://github.com/Vhmit" revision="lineage-24.0" />
+  <remote name="lineageos" fetch="https://github.com/LineageOS" revision="lineage-24.0" />
+  
+  <!-- Additional -->
+  <project path="device/xiaomi/camera" name="PocoF3Releases/device_xiaomi_camera" remote="github" revision="aosp-17" />
+  <project path="vendor/xiaomi/camera" name="johnmart19/vendor_xiaomi_camera" remote="gitlab" revision="aosp-17" />
+  <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="lineageos" />
+  <project path="patches" name="android-patches-backports" remote="pocolegacy" revision="master" />
+
+  <!-- Trees -->
+  <project path="device/xiaomi/alioth" name="device_xiaomi_alioth" remote="pocolegacy" />
+  <project path="vendor/xiaomi/alioth" name="vendor_xiaomi_alioth" remote="pocolegacy" />
+  <project path="kernel/xiaomi/sm8250" name="kernel_xiaomi_sm8250" remote="pocolegacy" />
+
+</manifest>
