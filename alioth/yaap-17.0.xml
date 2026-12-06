@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- Track -->
+  <remote name="pocolegacy" fetch="https://github.com/Vhmit" revision="lineage-24.0" />
+  <remote name="yaap" fetch="https://github.com/yaap" revision="seventeen" />
+  
+  <!-- Additional -->
+  <project path="device/xiaomi/camera" name="PocoF3Releases/device_xiaomi_camera" remote="github" revision="aosp-17" />
+  <project path="vendor/xiaomi/camera" name="johnmart19/vendor_xiaomi_camera" remote="gitlab" revision="aosp-17" />
+  <project path="hardware/xiaomi" name="hardware_xiaomi" remote="yaap" />
+  <project path="patches" name="android-patches-backports" remote="pocolegacy" revision="master" />
+  <project path="prebuilts/clang/host/linux-x86/clang-r596125" name="crdroidandroid/android_prebuilts_clang_host_linux-x86_clang-r596125" remote="gitlab" revision="16.0" />
+
+  <!-- Trees -->
+  <project path="device/xiaomi/alioth" name="device_xiaomi_alioth" remote="pocolegacy" revision="yaap-17.0" />
+  <project path="vendor/xiaomi/alioth" name="vendor_xiaomi_alioth" remote="pocolegacy" />
+  <project path="kernel/xiaomi/sm8250" name="kernel_xiaomi_sm8250" remote="pocolegacy" />
+
+</manifest>
